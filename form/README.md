@@ -1,36 +1,63 @@
-# 🌿 Form Styling Project
+# User Registration Form
 
-## 📘 Description
-
-This project presents a clean and modern form design created using **HTML** and **CSS**. The goal is to provide a user-friendly interface with elegant styling, interactive hover/focus effects, and accessibility-friendly layout principles.  
-The form uses soft colors, smooth rounded inputs, and shadow effects to enhance visual appeal while maintaining simplicity and usability.
-
----
-
-## 🎨 Features
-
-- Responsive and centered form layout using **Flexbox**
-- Smooth hover and focus effects for input fields
-- Stylish rounded input fields and buttons
-- Separate color themes for Submit and Clear buttons
-- Glow effects on active inputs for user feedback
-- Readable typography using _Times New Roman_
-- Semantic elements such as `legend`, `label`, and `input`
+##  Overview
+This project is a simple **User Registration Form** built with **HTML5**.  
+It demonstrates how to collect user details such as **name, email, password, gender, and country**.  
+The form uses different **HTML input types** to ensure correct data entry.
 
 ---
 
-## 🧩 Technologies Used
-
-- **HTML5** — for form structure
-- **CSS3** — for styling, layout, and interaction effects
+## Features
+- Collects **Full Name**, **Email**, and **Password**
+- Includes **Radio Buttons** for gender selection
+- Includes a **Dropdown Menu** for selecting a country
+- Uses **Form validation** (`required`, `type`, and `minlength` attributes)
+- Submits data using the **POST method**
 
 ---
 
-## ⚙️ Installation
+##  Technologies Used
 
-To use or modify this project on your local machine:
+##  Code Example
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration Form</title>
+</head>
+<body>
+  <h2>User Registration</h2>
+  <form action="#" method="post">
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+    <br><br>
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/form-styling-project.git
-   ```
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" minlength="6" required>
+   
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male" required> Male
+    <input type="radio" name="gender" value="female"> Female
+    <br><br>
+
+    <label for="country">Country:</label>
+    <select id="country" name="country" required>
+      <option value="">--Select--</option>
+      <option value="Kenya">Kenya</option>
+      <option value="Uganda">Uganda</option>
+      <option value="Tanzania">Tanzania</option>
+      <option value="Nigeria">Nigeria</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>
+
