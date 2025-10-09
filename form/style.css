@@ -1,0 +1,117 @@
+body {
+    align-self: center;
+    margin: 10;
+  /* Set a light neutral background for the entire page */
+  background-color: #f9fafb;
+}
+
+/* Form Container */
+.form {
+  /* Use flexbox for layout and alignment */
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  align-content: center;
+
+  /* Form appearance */
+  background-color: #f9fafb;
+  width: 600px;
+  margin: 50px;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(10, 0, 10, 10);
+
+  /* Typography */
+  font: 500;
+  font-family: "Times New Roman", Times, serif;
+  line-height: normal;
+}
+
+/* Label Styling*/
+label {
+  /* Make labels bold and readable */
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #02151f;
+}
+
+/*Header Styling*/
+h1 {
+  /* Align title to the left and apply brand color */
+  text-align: left;
+  color: #0b7386;
+  font: weight 100px; /* (Note: You might want to fix this to font-weight: 100; ) */
+}
+
+/*Input and Select Fields*/
+input,
+select {
+  /* Define field dimensions and spacing */
+  width: 40%;
+  padding: 10px;
+  margin: 10px 0;
+
+  /* Border and shape */
+  border: 1px solid #b01111;
+  border-radius: 50px;
+
+  /* Text and background colors */
+  color: rgb(13, 130, 91);
+  background-color: rgb(237, 235, 231);
+}
+
+/* Legend Styling*/
+legend {
+  font-weight: bold;
+  color: #4e0e82;
+}
+
+/*File Upload Field (Resume)*/
+#resume {
+  border: 1px solid #b01111;
+  border-radius: 50px;
+  background-color: rgb(237, 235, 231);
+}
+
+/* Submit Button*/
+#submit {
+  background-color: #06ec40;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/*Clear Button*/
+#clear {
+  background-color: #f11809;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  size-adjust: 1px;
+}
+
+/*Hover Effects for Buttons*/
+#submit:hover {
+  background-color: #02151f; /* Darker shade for feedback */
+}
+#clear:hover {
+  background-color: #4e0e82; /* Violet hover for clear button */
+}
+
+/* ===== Input Hover and Focus States ===== */
+input:hover {
+  border-color: #090a09; /* Slight darkening on hover */
+}
+input:focus,
+input:active {
+  border-color: #16b516; /* Highlight green border when active */
+  box-shadow: 0 0 20px rgba(32, 2, 32, 0.5); /* Glow effect */
+  outline: none; /* Remove default blue outline */
+}
